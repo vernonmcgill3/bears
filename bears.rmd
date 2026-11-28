@@ -23,6 +23,7 @@ bears$MONTH<- as.factor(bears$MONTH)
 ```{r}
 plot(LENGTH~NECK,data=bears, pch=19)
 ```
+
 As neck circumference increases, length tends to increase. The plot is primarily linear. 
 
 ```{r}
@@ -39,7 +40,8 @@ Then order them from worst to best by its value of Adjusted-Rsquared (bigger is 
 ```{r}
 plot(LENGTH~HEADLEN,data=bears)
 ```
-As headlength increases, so does length, however this box plot isn't entirelt linear. 
+
+As headlength increases, so does length, however this box plot isn't entirely linear. 
 
 ```{r}
 model.2 <- lm(LENGTH~HEADLEN,data=bears)
@@ -52,6 +54,7 @@ The adjusted R-squared is 0.8463 which is bigger than the previous model's.
 ```{r}
 plot(LENGTH~HEADWTH,data=bears)
 ```
+
 It appears as head width increases, length loosly increases as well. However, there quite a bit of deviation from the usual linear plot. 
 
 ```{r}
@@ -66,6 +69,7 @@ The adjusted R-squared is 0.5409. This makes the plot the lowest score so far.
 ```{r}
 plot(LENGTH~CHEST,data=bears)
 ```
+
 As chest size increases so does length in a somewhat linear fashion with slight deviation. 
 
 ```{r}
@@ -75,5 +79,17 @@ summary.lm(model.4)
 The adjusted R-squared is 0.791 making it the second largest so far. 
 
 ## Model LENGTH ~ WEIGHT
+
+```{r}
+plot(LENGTH~WEIGHT,data=bears)
+```
+
+As weight increases length does as well especially at the beginning of the plot. This makes the beginning of the plot deviate a bit from the usual linear plot. 
+
+```{r}
+model.5 <- lm(LENGTH~WEIGHT,data=bears)
+summary.lm(model.5)
+```
+The adjusted R-squared is 0.7472 making it the second lowest score of them all. 
 
 
