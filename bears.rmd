@@ -49,11 +49,30 @@ The adjusted R-squared is 0.8463 which is bigger than the previous model's.
 
 ## Model LENGTH ~ HeadWTH
 
+```{r}
+plot(LENGTH~HEADWTH,data=bears)
+```
+It appears as head width increases, length loosly increases as well. However, there quite a bit of deviation from the usual linear plot. 
 
+```{r}
+model.3 <- lm(LENGTH~HEADWTH,data=bears)
+summary.lm(model.3)
+```
+
+The adjusted R-squared is 0.5409. This makes the plot the lowest score so far. 
 
 ## Model LENGTH ~ CHEST
 
+```{r}
+plot(LENGTH~CHEST,data=bears)
+```
+As chest size increases so does length in a somewhat linear fashion with slight deviation. 
 
+```{r}
+model.4 <- lm(LENGTH~CHEST,data=bears)
+summary.lm(model.4)
+```
+The adjusted R-squared is 0.791 making it the second largest so far. 
 
 ## Model LENGTH ~ WEIGHT
 
