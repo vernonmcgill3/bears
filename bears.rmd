@@ -92,4 +92,10 @@ summary.lm(model.5)
 ```
 The adjusted R-squared is 0.7472 making it the second lowest score of them all. 
 
+# In order from biggest to smallest R-squared values. The smallest are the losers and should be ashamed. 
 
+LENGTH-HEADLEN .8463  
+LENGTH-CHEST .791  
+LENGTH-NECK .7524  
+LENGTH-WEIGHT 7472  
+and the loser is LENGTH-HEADWTH .5409  
